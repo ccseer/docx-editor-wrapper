@@ -180,3 +180,8 @@ $RECYCLE.BIN/
 # Built Visual Studio Code Extensions
 *.vsix
 AGENTS.md
+
+# Release build artifact
+bin/convert.exe
+
+bin/runtime/
