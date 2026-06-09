@@ -1,0 +1,85 @@
+docx-editor-wrapper
+Copyright (C) 2024 Corey (https://1218.io)
+
+This product is a Seer convert plugin that previews .docx files by generating
+an offline HTML viewer. Licensed under the Apache License, Version 2.0.
+
+-------------------------------------------------------------------------------
+Third-Party Components
+-------------------------------------------------------------------------------
+
+This software includes the following third-party components under their
+respective licenses:
+
+---
+
+docx-preview
+  https://github.com/Volox/react-docx
+  Apache-2.0
+  Copyright 2023 docx-preview contributors
+
+JSZip
+  https://github.com/Stuk/jszip
+  (MIT OR GPL-3.0-or-later)
+  Copyright 2009-2016 Stuart Knightley, David Duponchel, Franz Buchinger,
+  António Afonso
+
+pako
+  https://github.com/nodeca/pako
+  (MIT AND Zlib)
+  Copyright 2014-2017 Vitaly Puzrin and Andrey Tupitsin
+
+lie
+  https://github.com/calvinmetcalf/lie
+  MIT
+  Copyright 2014-2018 Calvin Metcalf
+
+immediate
+  https://github.com/calvinmetcalf/immediate
+  MIT
+  Copyright 2014-2018 Calvin Metcalf
+
+setimmediate
+  https://github.com/YuzuJS/setImmediate
+  MIT
+  Copyright 2012 Barnesandnoble.com, llc, Donavon West, and Domenic Denicola
+
+readable-stream
+  https://github.com/nodejs/readable-stream
+  MIT
+  Copyright Node.js contributors. All rights reserved.
+
+core-util-is
+  https://github.com/isaacs/core-util-is
+  MIT
+  Copyright 2014 Joyent, Inc.
+
+inherits
+  https://github.com/isaacs/inherits
+  ISC
+  Copyright 2013 Isaac Z. Schlueter
+
+isarray
+  https://github.com/juliangruber/isarray
+  MIT
+  Copyright 2013 Julian Gruber
+
+process-nextick-args
+  https://github.com/calvinmetcalf/process-nextick-args
+  MIT
+  Copyright 2015 Calvin Metcalf
+
+safe-buffer
+  https://github.com/feross/safe-buffer
+  MIT
+  Copyright Feross Aboukhadijeh
+
+string_decoder
+  https://github.com/nodejs/string_decoder
+  MIT
+  Copyright Node.js contributors. All rights reserved.
+
+util-deprecate
+  https://github.com/TooTallNate/util-deprecate
+  MIT
+  Copyright 2014 Nathan Rajlich

@@ -1,0 +1,21 @@
+{
+    "name": "docx-editor-wrapper",
+    "version": "1.0.0",
+    "appMinVersion": "3.9.10",
+    "type": "convert",
+    "entry": "convert.exe",
+    "formats": [
+        "docx"
+    ],
+    "roles": [
+        "viewer"
+    ],
+    "args": [
+        "${no_cache}",
+        "--input",
+        "${input_file}",
+        "--output",
+        "${output_file}"
+    ],
+    "description": "Preview .docx files as rendered HTML offline."
+}

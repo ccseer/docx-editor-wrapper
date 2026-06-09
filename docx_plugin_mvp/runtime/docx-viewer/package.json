@@ -1,0 +1,18 @@
+{
+  "name": "docx-viewer",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Converts .docx files to self-contained HTML viewer using docx-preview",
+  "main": "convert.js",
+  "scripts": {
+    "build": "pkg convert.js --output ../../../bin/convert.exe"
+  },
+  "dependencies": {
+    "docx-preview": "^0.3.7",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1",
+    "postject": "^1.0.0-alpha.6"
+  }
+}

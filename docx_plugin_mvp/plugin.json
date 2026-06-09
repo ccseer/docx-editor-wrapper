@@ -1,0 +1,17 @@
+{
+  "name": "docx-html-mvp",
+  "version": "0.1.0",
+  "appMinVersion": "3.9.10",
+  "type": "convert",
+  "entry": "convert.ps1",
+  "formats": ["docx"],
+  "roles": ["viewer"],
+  "args": [
+    "${no_cache}",
+    "--input",
+    "${input_file}",
+    "--output",
+    "${output_file}"
+  ],
+  "description": "Converts docx documents to a single generated html preview for Seer."
+}
