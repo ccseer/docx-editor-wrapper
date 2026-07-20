@@ -22,8 +22,8 @@ folder is created there.
 
 ## Seer Install
 
-1. Copy the entire `tools/docx_plugin_mvp` folder somewhere stable (e.g.
-   `C:\Users\<you>\seer-plugins\docx-html-mvp\`).
+1. Copy the entire `docx_plugin_mvp` folder somewhere stable (e.g.
+   `C:\Users\<you>\seer-plugins\docx_plugin_mvp\`).
 
 2. **Verify the folder contains**:
    ```
@@ -36,6 +36,9 @@ folder is created there.
        package.json
    _sample.docx               ← for immediate testing
    ```
+
+   > End users who only want the prebuilt plugin can skip setup and copy the
+   > `bin/` folder instead — it is self-contained (no Node.js required).
 
 3. Open Seer → Settings → Plugins → Install.
 

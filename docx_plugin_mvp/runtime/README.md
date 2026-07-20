@@ -6,12 +6,13 @@ The `docx-viewer/` directory contains a Node.js-based converter that packages
 the source `.docx` into a generated HTML preview and renders it with
 `docx-preview`.
 
-**Entry point:** `convert.js <input.docx> <output.html>`
+**Entry point:** `convert.js --input <input.docx> --output <output_stem>`
 
-Input: source `.docx` path
-Output: final `.html` path
+Input: source `.docx` path (resolved via `path.resolve`)
+Output: final `<output_stem>.html` path
 Exit 0: success, HTML file written
-Non-zero: failure, no valid HTML produced
+Exit 2: input file / args missing
+Exit 3: conversion failure
 
 **Dependencies:** Node.js runtime and installed viewer dependencies, provisioned
 via `setup.ps1`.
@@ -26,17 +27,13 @@ via `setup.ps1`.
 ## Launcher Chain
 
 ```
-Seer → convert.ps1 → node convert.js <input.docx> <output.html>
+Seer → convert.ps1 → node convert.js --input <input.docx> --output <output_stem>
 ```
 
 - `convert.ps1` — Seer detects `.ps1` and invokes via `powershell -File`; script
   parses `--input`/`--output`, finds Node.js, invokes the converter
 - `convert.js` — reads `.docx`, embeds it into HTML, and wires the generated
   page to the plugin's `docx-preview` runtime
-
-## Stub Runtime (Deprecated)
-
-`stub-convert.ps1` is preserved for reference only.
 
 ## Future Runtime (Fully Static Export Phase)
 
