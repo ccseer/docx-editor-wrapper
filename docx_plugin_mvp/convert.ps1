@@ -75,7 +75,7 @@ if (-not $nodePath) {
     exit 6
 }
 
-& $nodePath $convertScript $inputPath $outputHtml
+& $nodePath $convertScript --input $inputPath --output $outputStem
 $code = $LASTEXITCODE
 if ($code -ne 0) {
     exit $code
